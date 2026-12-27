@@ -5,6 +5,13 @@ versioned section and add the publication date when that version ships.
 
 ## Unreleased
 
+### Fixed
+
+- Correct the REXROV thrusters: set the propeller diameter to 0.1778 m, apply
+  each mounting pose once and mirror the pitch of thruster 4 to match
+  thruster 3. Equal thrust on the four vertical thrusters now moves the
+  vehicle straight up or down.
+
 ## 1.2.0 - 2026-12-16
 
 [Release notes and migration guide](docs/releases/v1.2.0.md).
